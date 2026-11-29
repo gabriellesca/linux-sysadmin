@@ -1,95 +1,33 @@
-# 🐧 Linux System Administration — Ubuntu + VirtualBox
+# Linux system administration practice
 
-Prática de **administração de sistemas Linux** utilizando Ubuntu em ambiente virtualizado com Oracle VM VirtualBox. O projeto documenta a configuração da máquina virtual, exploração da hierarquia de diretórios e execução de comandos essenciais.
+Notes and screenshots from a Linux lab for my Operating Systems course: an Ubuntu virtual machine on VirtualBox, used to practice basic administration from the terminal.
 
-Projeto desenvolvido como atividade prática da disciplina de **Sistemas Operacionais** no curso de Tecnólogo em Análise e Desenvolvimento de Sistemas.
+| Terminal | Command history |
+|---|---|
+| ![Terminal](assets/linux_terminal.png) | ![Commands](assets/linux_comandos.png) |
 
----
+## What I did
 
-## 📸 Screenshots
+1. Installed Oracle VM VirtualBox and created an Ubuntu VM
+2. Explored the directory tree (`/home`, `/etc`, `/var`, `/usr`, `/bin`, `/tmp`, `/root`)
+3. Created users and set passwords
+4. Created and navigated folders
+5. Checked who was logged in
+6. Exported the command history as a report
 
-**Terminal Ubuntu em execução**
-
-![Terminal](assets/linux_terminal.png)
-
-**Histórico de comandos executados**
-
-![Comandos](assets/linux_comandos.png)
-
----
-
-## ✨ Atividades Realizadas
-
-- Instalação e configuração do **Oracle VM VirtualBox**
-- Criação e configuração de uma **máquina virtual Ubuntu**
-- Exploração da **hierarquia de diretórios** do Linux
-- Criação de usuários com `adduser` e gerenciamento de senhas com `passwd`
-- Navegação e criação de diretórios com `mkdir`, `cd`, `pwd`, `ls`
-- Verificação de usuários ativos com `who`
-- Geração de **relatório com histórico de comandos** (`history`)
-
----
-
-## 🖥️ Comandos Praticados
+## Commands used
 
 ```bash
-# Criar usuário
-adduser nome_usuario
-
-# Alterar senha
-passwd nome_usuario
-
-# Verificar diretório atual
-pwd
-
-# Listar arquivos e diretórios
-ls -la
-
-# Criar diretórios
-mkdir nome_pasta
-
-# Navegar entre diretórios
-cd /caminho/da/pasta
-
-# Verificar usuários logados
-who
-
-# Ver histórico de comandos
-history
-
-# Ajuda de comandos
-help
+adduser username      # create a user
+passwd username       # set or change a password
+pwd                   # current directory
+ls -la                # list files, including hidden ones
+mkdir folder          # create a folder
+cd /path/to/folder    # move around
+who                   # logged-in users
+history               # command history
 ```
 
 ---
 
-## 🗂️ Estrutura de Diretórios Linux
-
-```
-/
-├── home/       → diretórios dos usuários
-├── etc/        → arquivos de configuração do sistema
-├── var/        → dados variáveis (logs, caches)
-├── usr/        → programas e bibliotecas do sistema
-├── bin/        → executáveis essenciais
-├── tmp/        → arquivos temporários
-└── root/       → diretório do superusuário
-```
-
----
-
-## 🛠️ Tecnologias
-
-![Linux](https://img.shields.io/badge/Linux-Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/Oracle-VirtualBox-183A61?style=flat&logo=virtualbox&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Terminal-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
----
-
-## 👩‍💻 Autora
-
-**Gabrielle Simone Cunha**
-
-[![GitHub](https://img.shields.io/badge/GitHub-gabriellesca-181717?style=flat&logo=github)](https://github.com/gabriellesca)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabrielle%20Simone-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/gabrielle-simone-928062392)
-[![Portfolio](https://img.shields.io/badge/Portf%C3%B3lio-gabriellesca.github.io-000?style=flat&logo=github-pages)](https://gabriellesca.github.io/meu-portfolio)
+Gabrielle Simone · [LinkedIn](https://www.linkedin.com/in/gabriellesca) · [GitHub](https://github.com/gabriellesca)
